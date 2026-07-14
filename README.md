@@ -8,6 +8,12 @@ A Frontend AI Engineering capstone project, built as part of the FlyRank AI inte
 - **Vite 6** — dev server and build tool
 - **TypeScript 5** — type-safe development
 
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) 20 LTS or newer (project developed on v23)
+- npm 10+ (bundled with Node.js)
+- [Git](https://git-scm.com/)
+
 ## Getting started
 
 ```bash
